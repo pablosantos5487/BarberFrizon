@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pablosantos5487.github.io/BarberFrizon/sitemap.xml
